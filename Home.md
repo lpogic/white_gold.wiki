@@ -13,11 +13,26 @@ Methods prefixed with `api_`, `abi_`, `self_`, `_abi_` belongs to the internal A
 
 #### BitmapButton
 Button with image and text.
-- image 
-- image=
-- [Button methods](#Button)
+- `image` attribute
+- [Button methods..](#Button)
+
+#### BoxLayoutRatios
+
+
+#### ButtonBase
+- `text` attribute
+- `text_position=` method
+- [ClickableWidget methods..](#ClickableWidget)
 
 #### Button
 Object with text, responding on press events.
-- text
-- text=
+- `on_press` signal
+- [ButtonBase methods..](#ButtonBase)
+
+#### ClickableWidget
+- `on_click` signal
+- `on_mouse_press` signal
+- `on_mouse_release` signal
+- `on_right_click` signal
+- `on_right_mouse_press` signal
+- `on_right_mouse_release` signal
